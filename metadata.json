@@ -1,0 +1,5 @@
+{
+  "name": "Onboarding Portal",
+  "description": "An onboarding portal for administrators to manage new hire packets and for candidates to complete their required documents and forms.",
+  "requestFramePermissions": []
+}
